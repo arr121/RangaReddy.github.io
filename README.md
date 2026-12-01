@@ -1,2 +1,1 @@
-# RangaReddy.github.io
-Short Portfolio of Myself
+# Ranga Reddy Arikeri
